@@ -83,8 +83,8 @@ NaijaGive/
 ### Installation
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
-cd YOUR_REPOSITORY
+git clone https://github.com/worldishealth11-code/NaijaGive.git
+cd NaijaGive/backend/src/
 npm install
 ```
 
